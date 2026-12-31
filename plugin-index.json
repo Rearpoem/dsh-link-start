@@ -27,15 +27,15 @@
       },
       "versions": [
         {
-          "version": "0.1.1",
-          "publishTimestamp": 1794373761,
+          "version": "0.1.2",
+          "publishTimestamp": 1798700083,
           "source": {
             "type": "git",
             "url": "https://github.com/Rearpoem/dsh-link-start",
-            "commit": "280a21a36be6cea969bd786782c70f0c2c8e0960"
+            "commit": "5c5ed71d19ad5338025225b35c1ef426edc6f691"
           },
           "engines": {
-            "dsh": ">=0.2.2-rc.1 <0.3.0"
+            "dsh": ">=0.2.2-rc.1 <0.5.0"
           }
         }
       ]
