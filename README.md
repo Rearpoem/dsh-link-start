@@ -28,7 +28,7 @@ English summary: a DSH plugin that replaces the startup screen with an ~18 s ani
 
 ## 安装
 
-需要 DSH `0.2.2-rc.1` 及以上、`0.3.0` 以下。装好后完全退出并重新打开 DSH。
+需要 DSH `0.2.2-rc.1` 及以上、`0.5.0` 以下。装好后完全退出并重新打开 DSH。
 
 **方式一：插件索引（可在 DSH 里浏览和一键安装）**
 
@@ -44,7 +44,7 @@ English summary: a DSH plugin that replaces the startup screen with an ~18 s ani
 **方式二：命令行**
 
 ```sh
-dsh plugin --profile desktop add https://github.com/Rearpoem/dsh-link-start/releases/download/v0.1.1/dsh-link-start-0.1.1.tgz
+dsh plugin --profile desktop add https://github.com/Rearpoem/dsh-link-start/releases/download/v0.1.2/dsh-link-start-0.1.2.tgz
 ```
 
 `desktop` 换成你要装进去的 profile 名（如 `web`）。

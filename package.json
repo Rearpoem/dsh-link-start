@@ -1,6 +1,6 @@
 {
   "name": "dsh-link-start",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "把 DSH 启动画面换成动画风格的 Link Start 连线动画，并显示你这台 DSH 的状态。",
   "keywords": [
     "dsh-plugin",
@@ -20,7 +20,7 @@
   "license": "MIT",
   "author": "FHun",
   "engines": {
-    "dsh": ">=0.2.2-rc.1 <0.3.0"
+    "dsh": ">=0.2.2-rc.1 <0.5.0"
   },
   "exports": {
     ".": "./dist/index.js",
